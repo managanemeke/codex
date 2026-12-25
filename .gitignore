@@ -1,1 +1,16 @@
-.idea
+#begin-exclude-all
+*
+
+#begin-include-directories-on-first-level
+!/*/
+
+#begin-include-files-on-every-level
+!.editorconfig
+!.gitattributes
+!.gitignore
+
+#begin-include-files-on-first-level
+!/readme.md
+
+#end-exclude-directories-on-every-level
+.idea/
