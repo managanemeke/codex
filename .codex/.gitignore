@@ -1,0 +1,8 @@
+#begin-exclude-all
+*
+
+#begin-include-files-on-every-level
+!.gitignore
+
+#begin-include-files-on-first-level
+!/config.toml
